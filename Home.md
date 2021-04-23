@@ -3,7 +3,7 @@
 ## Table of Contents
 
 <p>
-<div class="lev1"><a href="#IntroductionDL"><span class="toc-item-num">1&nbsp;&nbsp;</span>Deep Learning Introduction</a></div>
+<div class="lev1"><a href="#Mathematics"><span class="toc-item-num">1&nbsp;&nbsp;</span>Mathematics for Deep Learning</a></div>
 <div class="lev1"><a href="#Python"><span class="toc-item-num">2&nbsp;&nbsp;</span>Python</a></div>
 <div class="lev1"><a href="#Numpy"><span class="toc-item-num">3&nbsp;&nbsp;</span>Numpy</a></div>
 <div class="lev1"><a href="#TensorFlow"><span class="toc-item-num">4&nbsp;&nbsp;</span>TensorFlow</a></div>
