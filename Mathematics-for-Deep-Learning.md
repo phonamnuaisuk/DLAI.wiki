@@ -1,3 +1,9 @@
+<script src="//yihui.org/js/math-code.js"></script>
+<!-- Just one possible MathJax CDN below. You may use others. -->
+<script async
+  src="//mathjax.rstudio.com/latest/MathJax.js?config=TeX-MML-AM_CHTML">
+</script>
+
 # Derivatives and optimization
 
 When trying to optimize a function $f(x)$, we look for the values of $x$ that minimize (or maximize) the function.
