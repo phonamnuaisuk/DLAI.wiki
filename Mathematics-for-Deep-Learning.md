@@ -1,4 +1,10 @@
-\usepackage{mathtools}
+```
+{
+  "firstName": "John",
+  "lastName": "Smith",
+  "age": 25
+}
+``` 
 
 # Derivatives and optimization
 
