@@ -1,5 +1,5 @@
 
-
+[](https://latex.codecogs.com/svg.latex?
 |                  | Function $f$ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Derivative $f'$ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
 | ---------------- |------------------- | ------------------------------- |
 | **Constant**     | $f(x) = c$         | $f'(x) = 0$                     |
@@ -12,7 +12,7 @@
 | **Sin**          | $f(x) = \sin(x)$   | $f'(x) = \cos(x) $              |
 | **Cos**          | $f(x) = \cos(x)$   | $f'(x) = -\sin(x) $             |
 | **Tan**          | $f(x) = \tan(x)$   | $f'(x) = \dfrac{1}{\cos^2(x)}$  |
-| **Chain Rule**   | $f(x) = g(h(x))$ | $f'(x) = g'(h(x))\,h'(x)$  |
+| **Chain Rule**   | $f(x) = g(h(x))$ | $f'(x) = g'(h(x))\,h'(x)$  |)
 
 
 
