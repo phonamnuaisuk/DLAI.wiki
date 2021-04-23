@@ -5,7 +5,7 @@
 <p>
 <div class="lev1"><a href="#Mathematics"><span class="toc-item-num">1&nbsp;&nbsp;</span>Mathematics for Deep Learning</a></div>
 <div class="lev1"><a href="#Tools"><span class="toc-item-num">2&nbsp;&nbsp;</span>Tools: Python, Pandas, Numpy, Sklearn, Matplotlib</a></div>
-<div class="lev1"><a href="#TensorFlow"><span class="toc-item-num">3&nbsp;&nbsp;</span>TensorFlow</a></div>
+<div class="lev1"><a href="#TensorFlow"><span class="toc-item-num">3&nbsp;&nbsp;</span>TensorFlow and Keras</a></div>
 <div class="lev1"><a href="#Keras1"><span class="toc-item-num">4&nbsp;&nbsp;</span>Construct Model</a></div>
 <div class="lev1"><a href="#Keras2"><span class="toc-item-num">5&nbsp;&nbsp;</span>Train Model</a></div>
 <div class="lev1"><a href="#ImageClassification"><span class="toc-item-num">6&nbsp;&nbsp;</span>Image Classification</a></div>
