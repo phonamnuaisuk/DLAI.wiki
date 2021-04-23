@@ -8,14 +8,14 @@
 
 3. [TensorFlow and Keras]()
 
-[Construct DL Models]()
+4. [Construct DL Models]()
 
-[Train DL and Deploy DL Models]()
+5. [Train DL and Deploy DL Models]()
 
-[Application: Image Classification]()
+6. [Application: Image Classification]()
 
-[Application: Sentiment Analysis]()
+7. [Application: Sentiment Analysis]()
 
-[Application: Pix2Pix Transformation]()
+8. [Application: Pix2Pix Transformation]()
 
-[Exercises]()
+9. [Exercises]()
