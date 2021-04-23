@@ -1,6 +1,4 @@
----
-useMath: true
----
+\usepackage{mathtools}
 
 # Derivatives and optimization
 
