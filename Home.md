@@ -2,11 +2,11 @@
 
 ## Table of Contents
 
-[Mathematics for Deep Learning](https://github.com/phonamnuaisuk/DLAI/wiki/Mathematics-for-Deep-Learning)
+1. [Mathematics for Deep Learning](https://github.com/phonamnuaisuk/DLAI/wiki/Mathematics-for-Deep-Learning)
 
-[Python, Pandas, Numpy, Sklearn, Matplotlib]()
+2. [Python, Pandas, Numpy, Sklearn, Matplotlib]()
 
-[TensorFlow and Keras]()
+3. [TensorFlow and Keras]()
 
 [Construct DL Models]()
 
