@@ -8,7 +8,7 @@
 <div class="lev1"><a href="#TensorFlow"><span class="toc-item-num">3&nbsp;&nbsp;</span>TensorFlow and Keras</a></div>
 <div class="lev1"><a href="#Keras1"><span class="toc-item-num">4&nbsp;&nbsp;</span>Construct Model</a></div>
 <div class="lev1"><a href="#Keras2"><span class="toc-item-num">5&nbsp;&nbsp;</span>Train Model</a></div>
-<div class="lev1"><a href="#ImageClassification"><span class="toc-item-num">6&nbsp;&nbsp;</span>Image Classification</a></div>
-<div class="lev1"><a href="#TextAnalysis"><span class="toc-item-num">7&nbsp;&nbsp;</span>Sentiment Analysis</a></div>
-<div class="lev1"><a href="#Pix2pixtransformation"><span class="toc-item-num">8&nbsp;&nbsp;</span>Pix2Pix Transformation</a></div>
+<div class="lev1"><a href="#ImageClassification"><span class="toc-item-num">6&nbsp;&nbsp;</span>Application: Image Classification</a></div>
+<div class="lev1"><a href="#TextAnalysis"><span class="toc-item-num">7&nbsp;&nbsp;</span>Application: Sentiment Analysis</a></div>
+<div class="lev1"><a href="#Pix2pixtransformation"><span class="toc-item-num">8&nbsp;&nbsp;</span>Application: Pix2Pix Transformation</a></div>
 <div class="lev1"><a href="#Exercises"><span class="toc-item-num">9&nbsp;&nbsp;</span>Exercises</a></div>
