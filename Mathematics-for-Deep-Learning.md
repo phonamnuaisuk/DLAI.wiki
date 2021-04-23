@@ -1,3 +1,6 @@
+---
+useMath: true
+---
 
 # Derivatives and optimization
 
