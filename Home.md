@@ -1,7 +1,7 @@
 # Introduction to Deep Learning
 
 ## Table of Contents
-[Mathematics for Deep Learning]()
+[Mathematics for Deep Learning](https://github.com/phonamnuaisuk/DLAI/wiki/Mathematics-for-Deep-Learning)
 <p>
 <div class="lev1"><a href="#Mathematics"><span class="toc-item-num">1&nbsp;&nbsp;</span>Mathematics for Deep Learning</a></div>
 <div class="lev1"><a href="#Tools"><span class="toc-item-num">2&nbsp;&nbsp;</span>Tools: Python, Pandas, Numpy, Sklearn, Matplotlib</a></div>
