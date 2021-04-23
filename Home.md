@@ -11,4 +11,4 @@
 <div class="lev1"><a href="#ImageClassification"><span class="toc-item-num">6&nbsp;&nbsp;</span>Image Classification</a></div>
 <div class="lev1"><a href="#TextAnalysis"><span class="toc-item-num">7&nbsp;&nbsp;</span>Sentiment Analysis</a></div>
 <div class="lev1"><a href="#Pix2pixtransformation"><span class="toc-item-num">8&nbsp;&nbsp;</span>Pix2Pix Transformation</a></div>
-<div class="lev1"><a href="#Exercises"><span class="toc-item-num">20&nbsp;&nbsp;</span>Exercises</a></div>
+<div class="lev1"><a href="#Exercises"><span class="toc-item-num">9&nbsp;&nbsp;</span>Exercises</a></div>
